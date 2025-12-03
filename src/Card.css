@@ -1,0 +1,19 @@
+.card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 600px;
+  margin: 10px;
+  background-color: #fff;
+  border-radius: 12px; /* rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* subtle shadow */
+  padding: 0.3rem;
+}
+
+.removebtn {
+  padding: 0.3rem;
+  background-color: lightcoral;
+  color: red;
+  border-radius: 0.5rem;
+}
